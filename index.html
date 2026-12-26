@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sannu Desk: the front desk that never closes</title>
+  <meta name="description" content="Sannu Desk answers your customers on WhatsApp in Hausa, English and Pidgin, books appointments and sends reminders, day and night.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23233A5E'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-style='italic' fill='%23F6F2EA' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a href="#" class="word">Sannu <span>Desk</span></a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#demo">Try the demo</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#waitlist" class="btn small">Join the pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero wrap">
+    <p class="kicker">For clinics, pharmacies, salons &amp; small hotels</p>
+    <h1>The front desk that <em>never closes.</em></h1>
+    <p class="sub">Sannu Desk answers your customers on WhatsApp in Hausa, English and Pidgin, books their appointments and reminds them before they come, so no message waits until morning.</p>
+    <div class="cta-row">
+      <a href="#demo" class="btn">Try the demo</a>
+      <a href="#waitlist" class="btn ghost">Join the Kano pilot</a>
+    </div>
+    <p class="note">Now building · Pilot starting in Kano, Nigeria</p>
+  </section>
+
+  <section class="band">
+    <div class="wrap cols3">
+      <div>
+        <h3>Messages at midnight</h3>
+        <p>Customers write when they’re free, not when you are. Late replies mean lost bookings.</p>
+      </div>
+      <div>
+        <h3>The same five questions</h3>
+        <p>“How much?” “Are you open?” “Where are you?” Your staff answer them all day.</p>
+      </div>
+      <div>
+        <h3>Not just English</h3>
+        <p>Many customers write, or send voice notes, in Hausa or Pidgin. Most chatbots can’t follow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="wrap how">
+    <h2><span class="n">01</span>How it works</h2>
+    <ol class="steps">
+      <li>
+        <b>Tell us about your business</b>
+        <p>Your services, prices, opening hours, location and the times you take appointments.</p>
+      </li>
+      <li>
+        <b>Connect your WhatsApp number</b>
+        <p>Sannu Desk works on your existing business number through WhatsApp’s official Business Platform.</p>
+      </li>
+      <li>
+        <b>It answers, books and reminds</b>
+        <p>Customers get instant answers in their language. Appointments land in your calendar, and reminders go out before each visit.</p>
+      </li>
+      <li>
+        <b>You stay in charge</b>
+        <p>Anything it isn’t sure about, and anything medical, is passed to your staff. You see every conversation in your dashboard.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="demo" class="demo-sec">
+    <div class="wrap demo-grid">
+      <div class="demo-copy">
+        <h2><span class="n">02</span>Try it yourself</h2>
+        <p>This is a demo for an example clinic, <b>Gidan Lafiya Clinic</b> (not a real business). Ask about prices, opening hours or book an appointment, in English, Hausa or Pidgin.</p>
+        <p class="tries">Try:</p>
+        <div class="chips">
+          <button class="chip" data-q="Sannu, ina son ganin likita gobe da safe.">Sannu, ina son ganin likita gobe</button>
+          <button class="chip" data-q="How much is consultation?">How much is consultation?</button>
+          <button class="chip" data-q="Una dey open for Sunday?">Una dey open for Sunday?</button>
+          <button class="chip" data-q="Ina wurin asibitin yake?">Ina wurin asibitin yake?</button>
+        </div>
+        <p class="fine">Demo only. No real bookings are made and nothing is sent to WhatsApp.</p>
+      </div>
+
+      <div class="phone" aria-label="Demo chat">
+        <div class="phone-head">
+          <div class="avatar">G</div>
+          <div>
+            <div class="pname">Gidan Lafiya Clinic</div>
+            <div class="pstatus" id="status">answered by Sannu Desk</div>
+          </div>
+        </div>
+        <div class="chat" id="chat">
+          <div class="day">Today</div>
+          <div class="msg bot">Sannu da zuwa! 👋 Welcome to Gidan Lafiya Clinic. How can we help you today?</div>
+        </div>
+        <form class="composer" id="composer" autocomplete="off">
+          <input id="input" type="text" placeholder="Type a message" maxlength="300" aria-label="Message">
+          <button type="submit" aria-label="Send">➤</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="wrap pricing">
+    <h2><span class="n">03</span>Simple pricing</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Pilot</h3>
+        <p class="price">Free</p>
+        <p class="per">for our first Kano businesses</p>
+        <ul>
+          <li>Set up for you</li>
+          <li>WhatsApp answers &amp; bookings</li>
+          <li>Direct line to the founder</li>
+        </ul>
+      </div>
+      <div class="plan main">
+        <h3>Single location</h3>
+        <p class="price">Monthly</p>
+        <p class="per">one business, one WhatsApp number</p>
+        <ul>
+          <li>24/7 answers in Hausa, English &amp; Pidgin</li>
+          <li>Bookings and reminders</li>
+          <li>Owner dashboard</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Multi-branch</h3>
+        <p class="price">Monthly</p>
+        <p class="per">for groups with several locations</p>
+        <ul>
+          <li>Everything in Single</li>
+          <li>One dashboard for all branches</li>
+          <li>Staff accounts</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine center">Prices in naira will be set with our pilot customers.</p>
+  </section>
+
+  <section id="waitlist" class="join">
+    <div class="wrap join-grid">
+      <div>
+        <h2><span class="n">04</span>Join the Kano pilot</h2>
+        <p>We’re looking for a small group of clinics, pharmacies and salons to use Sannu Desk free while we build it with them. Leave your details and we’ll reach out on WhatsApp.</p>
+      </div>
+      <form id="wl" class="wl">
+        <label>Your name<input name="name" required maxlength="80"></label>
+        <label>Business name<input name="business" required maxlength="120"></label>
+        <label>Type of business
+          <select name="type">
+            <option>Clinic</option><option>Pharmacy</option><option>Diagnostic lab</option>
+            <option>Salon / spa</option><option>Hotel</option><option>Other</option>
+          </select>
+        </label>
+        <label>WhatsApp number<input name="phone" required maxlength="20" placeholder="e.g. 0803 000 0000"></label>
+        <button class="btn" type="submit">Request a pilot spot</button>
+        <p class="wl-msg" id="wlmsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div>
+      <a href="#" class="word small">Sannu <span>Desk</span></a>
+      <p>Made in Kano, Nigeria.</p>
+    </div>
+    <p class="gloss">“Sannu” is the everyday Hausa greeting: hello, welcome, well done.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
